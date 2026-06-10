@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Shot from "../components/Shot";
 
 export const metadata: Metadata = {
   title: "Réalisations — Eurekadev",
@@ -42,12 +43,13 @@ export default function Realisations() {
           </Link>
         </div>
         <div className="wrap case-hero-ph reveal">
-          <div
-            className="ph"
-            data-label="La Maison des Pains — page d'accueil"
-            data-parallax="-.02"
+          <Shot
+            src="/lamdp1.png"
+            alt="La Maison des Pains — page d'accueil du site"
+            parallax="-.02"
             style={{ aspectRatio: "16/8" }}
-          ></div>
+            sizes="(max-width:1380px) 100vw, 1380px"
+          />
         </div>
         <div className="wrap case-body">
           <div className="case-text reveal">
@@ -61,6 +63,17 @@ export default function Realisations() {
               <span className="chip">SEO local</span>
               <span className="chip">Next.js</span>
             </div>
+            <a
+              href="https://lamaisondupain.netlify.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-primary magnetic"
+              style={{ marginTop: "26px" }}
+            >
+              <span className="btn-label">
+                Visiter le site (démo) <span className="arrow">↗</span>
+              </span>
+            </a>
           </div>
           <div className="case-stats reveal reveal-delay-1">
             <div className="cstat">
@@ -78,8 +91,18 @@ export default function Realisations() {
           </div>
         </div>
         <div className="wrap case-gallery reveal">
-          <div className="ph" data-label="page produits" style={{ aspectRatio: "4/3" }}></div>
-          <div className="ph" data-label="fiche produit" style={{ aspectRatio: "4/3" }}></div>
+          <Shot
+            src="/lamdp2.png"
+            alt="La Maison des Pains — page produits"
+            style={{ aspectRatio: "4/3" }}
+            sizes="(max-width:820px) 100vw, 50vw"
+          />
+          <Shot
+            src="/lamdp3.png"
+            alt="La Maison des Pains — fiche produit"
+            style={{ aspectRatio: "4/3" }}
+            sizes="(max-width:820px) 100vw, 50vw"
+          />
         </div>
       </section>
 
@@ -97,12 +120,13 @@ export default function Realisations() {
           </Link>
         </div>
         <div className="wrap case-hero-ph reveal">
-          <div
-            className="ph"
-            data-label="Auto Performance 21 — page d'accueil"
-            data-parallax="-.02"
+          <Shot
+            src="/ap21-1.png"
+            alt="Auto Performance 21 — page d'accueil du site"
+            parallax="-.02"
             style={{ aspectRatio: "16/8" }}
-          ></div>
+            sizes="(max-width:1380px) 100vw, 1380px"
+          />
         </div>
         <div className="wrap case-body">
           <div className="case-text reveal">
@@ -117,6 +141,17 @@ export default function Realisations() {
               <span className="chip">Services</span>
               <span className="chip">SEO</span>
             </div>
+            <a
+              href="https://autoperf21.netlify.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-primary magnetic"
+              style={{ marginTop: "26px" }}
+            >
+              <span className="btn-label">
+                Visiter le site (démo) <span className="arrow">↗</span>
+              </span>
+            </a>
           </div>
           <div className="case-stats reveal reveal-delay-1">
             <div className="cstat">
@@ -134,8 +169,18 @@ export default function Realisations() {
           </div>
         </div>
         <div className="wrap case-gallery reveal">
-          <div className="ph" data-label="page prestations" style={{ aspectRatio: "4/3" }}></div>
-          <div className="ph" data-label="prise de rendez-vous" style={{ aspectRatio: "4/3" }}></div>
+          <Shot
+            src="/ap21-2.png"
+            alt="Auto Performance 21 — page des prestations"
+            style={{ aspectRatio: "4/3" }}
+            sizes="(max-width:820px) 100vw, 50vw"
+          />
+          <Shot
+            src="/ap21-3.png"
+            alt="Auto Performance 21 — prise de rendez-vous en ligne"
+            style={{ aspectRatio: "4/3" }}
+            sizes="(max-width:820px) 100vw, 50vw"
+          />
         </div>
       </section>
 
@@ -153,12 +198,13 @@ export default function Realisations() {
           </Link>
         </div>
         <div className="wrap case-hero-ph reveal">
-          <div
-            className="ph"
-            data-label="Les Petits Liens — page d'accueil"
-            data-parallax="-.02"
+          <Shot
+            src="/lpl1.png"
+            alt="Les Petits Liens — page d'accueil du site"
+            parallax="-.02"
             style={{ aspectRatio: "16/8" }}
-          ></div>
+            sizes="(max-width:1380px) 100vw, 1380px"
+          />
         </div>
         <div className="wrap case-body">
           <div className="case-text reveal">
@@ -173,6 +219,17 @@ export default function Realisations() {
               <span className="chip">Infos pratiques</span>
               <span className="chip">Accessibilité</span>
             </div>
+            <a
+              href="https://lespetitsliens.netlify.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-primary magnetic"
+              style={{ marginTop: "26px" }}
+            >
+              <span className="btn-label">
+                Visiter le site (démo) <span className="arrow">↗</span>
+              </span>
+            </a>
           </div>
           <div className="case-stats reveal reveal-delay-1">
             <div className="cstat">
@@ -190,8 +247,18 @@ export default function Realisations() {
           </div>
         </div>
         <div className="wrap case-gallery reveal">
-          <div className="ph" data-label="projet pédagogique" style={{ aspectRatio: "4/3" }}></div>
-          <div className="ph" data-label="infos pratiques" style={{ aspectRatio: "4/3" }}></div>
+          <Shot
+            src="/lpl2.png"
+            alt="Les Petits Liens — projet pédagogique"
+            style={{ aspectRatio: "4/3" }}
+            sizes="(max-width:820px) 100vw, 50vw"
+          />
+          <Shot
+            src="/lpl3.png"
+            alt="Les Petits Liens — informations pratiques"
+            style={{ aspectRatio: "4/3" }}
+            sizes="(max-width:820px) 100vw, 50vw"
+          />
         </div>
       </section>
 

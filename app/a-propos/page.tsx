@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Shot from "../components/Shot";
 
 export const metadata: Metadata = {
   title: "À propos — Eurekadev",
@@ -31,12 +32,13 @@ export default function APropos() {
             </p>
           </div>
           <div className="about-portrait reveal reveal-delay-1">
-            <div
-              className="ph"
-              data-label="portrait — photo de vous"
-              data-parallax="-.03"
+            <Shot
+              src="/pp.jpeg"
+              alt="Danny Grangeot, développeur web indépendant"
+              parallax="-.03"
               style={{ aspectRatio: "3/4" }}
-            ></div>
+              sizes="(max-width:820px) 100vw, 40vw"
+            />
           </div>
         </div>
       </header>

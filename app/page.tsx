@@ -1,4 +1,6 @@
 import Link from "next/link";
+import Image from "next/image";
+import Shot from "./components/Shot";
 
 export default function Home() {
   return (
@@ -48,7 +50,15 @@ export default function Home() {
         </div>
 
         <div className="hero-visual wrap reveal reveal-delay-2">
-          <div className="ph hero-ph" data-label="aperçu site moderne — capture projet">
+          <div className="shot-frame hero-ph">
+            <Image
+              src="/sitemoderne.jpeg"
+              alt="Aperçu d'un site web moderne réalisé par Eurekadev"
+              fill
+              priority
+              sizes="(max-width:760px) 100vw, 1200px"
+              style={{ objectFit: "cover" }}
+            />
             <div className="hero-ph-ui">
               <div className="ph-bar">
                 <i></i>
@@ -198,11 +208,13 @@ export default function Home() {
 
         <div className="wrap work-grid">
           <Link href="/realisations#maison-des-pains" className="work-card reveal">
-            <div
-              className="ph work-ph"
-              data-label="La Maison des Pains — vitrine"
-              data-parallax="-.02"
-            ></div>
+            <Shot
+              src="/lamdp4.png"
+              alt="La Maison des Pains — site vitrine de boulangerie artisanale"
+              className="work-ph"
+              parallax="-.02"
+              sizes="(max-width:820px) 100vw, 33vw"
+            />
             <div className="work-meta">
               <div>
                 <span className="work-cat mono-num">Boulangerie artisanale</span>
@@ -215,11 +227,13 @@ export default function Home() {
             href="/realisations#auto-performance"
             className="work-card reveal reveal-delay-1 offset"
           >
-            <div
-              className="ph work-ph"
-              data-label="Auto Performance 21 — vitrine + RDV"
-              data-parallax="-.02"
-            ></div>
+            <Shot
+              src="/ap21-4.png"
+              alt="Auto Performance 21 — site vitrine de garage automobile avec prise de rendez-vous"
+              className="work-ph"
+              parallax="-.02"
+              sizes="(max-width:820px) 100vw, 33vw"
+            />
             <div className="work-meta">
               <div>
                 <span className="work-cat mono-num">Garage automobile</span>
@@ -229,11 +243,13 @@ export default function Home() {
             </div>
           </Link>
           <Link href="/realisations#les-petits-liens" className="work-card reveal">
-            <div
-              className="ph work-ph"
-              data-label="Les Petits Liens — micro-crèche"
-              data-parallax="-.02"
-            ></div>
+            <Shot
+              src="/lpl4.png"
+              alt="Les Petits Liens — site vitrine de micro-crèche"
+              className="work-ph"
+              parallax="-.02"
+              sizes="(max-width:820px) 100vw, 33vw"
+            />
             <div className="work-meta">
               <div>
                 <span className="work-cat mono-num">Micro-crèche</span>

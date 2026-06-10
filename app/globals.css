@@ -232,6 +232,11 @@ html.anim .line-mask > span{ transform:translateY(105%); }
   background:color-mix(in srgb, var(--bg) 60%, transparent);
 }
 
+/* ---------- Real images (replace .ph placeholders) ---------- */
+.shot-frame{ position:relative; overflow:hidden; background:var(--bg-2);
+  border:1px solid var(--line-2); border-radius:var(--radius); }
+.shot-frame img{ object-fit:cover; }
+
 /* ---------- Cards / grids ---------- */
 .grid{ display:grid; gap:1px; background:var(--line-2); border:1px solid var(--line-2); border-radius:var(--radius); overflow:hidden; }
 

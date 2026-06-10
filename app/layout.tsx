@@ -23,9 +23,28 @@ const spaceMono = Space_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://eurekadev.fr"),
   title: "Eurekadev — Sites web qui travaillent pour votre activité",
   description:
     "Développeur web indépendant. Création et refonte de sites rapides, SEO-friendly et faciles à gérer pour artisans, indépendants et TPE/PME.",
+  manifest: "/site.webmanifest",
+  icons: {
+    icon: [
+      { url: "/favicon-32x32.png", sizes: "32x32", type: "image/png" },
+      { url: "/favicon-16x16.png", sizes: "16x16", type: "image/png" },
+      { url: "/favicon.ico" },
+    ],
+    apple: "/apple-touch-icon.png",
+  },
+  openGraph: {
+    type: "website",
+    locale: "fr_FR",
+    siteName: "Eurekadev",
+    title: "Eurekadev — Sites web qui travaillent pour votre activité",
+    description:
+      "Développeur web indépendant. Création et refonte de sites rapides, SEO-friendly et faciles à gérer pour artisans, indépendants et TPE/PME.",
+    images: ["/eurekadevlogo.png"],
+  },
 };
 
 export default function RootLayout({

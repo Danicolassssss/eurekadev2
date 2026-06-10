@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Shot from "../components/Shot";
 
 export const metadata: Metadata = {
   title: "Services — Eurekadev",
@@ -52,12 +53,12 @@ export default function Services() {
             </Link>
           </div>
           <div className="svc-visual">
-            <div className="ph" data-label="maquette desktop" style={{ aspectRatio: "4/3" }}></div>
-            <div
-              className="ph"
-              data-label="maquette mobile"
-              style={{ aspectRatio: "3/4", marginTop: "36px" }}
-            ></div>
+            <Shot
+              src="/creationdesiteweb.jpeg"
+              alt="Création de site web sur mesure"
+              style={{ aspectRatio: "4/3", flex: 1 }}
+              sizes="(max-width:820px) 100vw, 50vw"
+            />
           </div>
         </div>
       </section>
@@ -83,17 +84,14 @@ export default function Services() {
               Auditer mon site actuel →
             </Link>
           </div>
-          <div className="svc-visual ba">
-            <div
-              className="ph"
-              data-label="avant — site existant"
-              style={{ aspectRatio: "16/10" }}
-            ></div>
-            <div
-              className="ph ba-after"
-              data-label="après — refonte"
-              style={{ aspectRatio: "16/10" }}
-            ></div>
+          <div className="svc-visual">
+            <Shot
+              src="/refontedesiteweb.jpeg"
+              alt="Refonte de site web — avant / après"
+              className="ba-after"
+              style={{ aspectRatio: "16/10", flex: 1 }}
+              sizes="(max-width:820px) 100vw, 50vw"
+            />
           </div>
         </div>
       </section>
@@ -120,36 +118,12 @@ export default function Services() {
             </Link>
           </div>
           <div className="svc-visual">
-            <div className="seo-card">
-              <div className="seo-row">
-                <span>Performance</span>
-                <span className="mono-num">98</span>
-              </div>
-              <div className="seo-bar">
-                <i style={{ width: "98%" }}></i>
-              </div>
-              <div className="seo-row">
-                <span>Accessibilité</span>
-                <span className="mono-num">100</span>
-              </div>
-              <div className="seo-bar">
-                <i style={{ width: "100%" }}></i>
-              </div>
-              <div className="seo-row">
-                <span>SEO</span>
-                <span className="mono-num">100</span>
-              </div>
-              <div className="seo-bar">
-                <i style={{ width: "100%" }}></i>
-              </div>
-              <div className="seo-row">
-                <span>Bonnes pratiques</span>
-                <span className="mono-num">96</span>
-              </div>
-              <div className="seo-bar">
-                <i style={{ width: "96%" }}></i>
-              </div>
-            </div>
+            <Shot
+              src="/seo.jpeg"
+              alt="Optimisation SEO et contenu pour le référencement Google"
+              style={{ aspectRatio: "4/3", flex: 1 }}
+              sizes="(max-width:820px) 100vw, 50vw"
+            />
           </div>
         </div>
       </section>
@@ -176,20 +150,12 @@ export default function Services() {
             </Link>
           </div>
           <div className="svc-visual">
-            <div className="maint-list">
-              <div className="maint-item">
-                <span className="dot-ok"></span>Sauvegarde automatique — quotidienne
-              </div>
-              <div className="maint-item">
-                <span className="dot-ok"></span>Mises à jour de sécurité — appliquées
-              </div>
-              <div className="maint-item">
-                <span className="dot-ok"></span>Disponibilité — 99,9%
-              </div>
-              <div className="maint-item">
-                <span className="dot-ok"></span>Temps de réponse support — &lt; 48h
-              </div>
-            </div>
+            <Shot
+              src="/maintenace.jpeg"
+              alt="Maintenance de site web : mises à jour, sauvegardes et sécurité"
+              style={{ aspectRatio: "4/3", flex: 1 }}
+              sizes="(max-width:820px) 100vw, 50vw"
+            />
           </div>
         </div>
       </section>
