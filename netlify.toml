@@ -1,0 +1,5 @@
+# Netlify config lives in the repo so it overrides the dashboard settings.
+# The site is a fully static Next.js export — publish the `out/` folder directly.
+[build]
+  command = "npm run build"
+  publish = "out"
